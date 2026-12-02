@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.wired.com/story/ai-solved-maths-most-famous-problem/",
-      "title": "AIが解いたリーマン予想、1700万行の証明を人間が理解しきれない",
-      "published_date": "2026-11-24",
-      "collected_date": "2026-11-25",
-      "source": "Wired (AI)"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
-      "title": "Anthropic、コードのレビュー・修正・承認をAIに任せる「Claude Ship」を発表",
-      "published_date": "2026-11-23",
-      "collected_date": "2026-11-25",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://venturebeat.com/technology/z-ais-glm-5-4-aims-to-match-models-up-to-four-times-its-size-by-running-28-layers-twice",
-      "title": "Z.ai「GLM-5.4」、同じ28層を2回通して4倍規模のモデルに迫ると主張",
-      "published_date": "2026-11-23",
-      "collected_date": "2026-11-25",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/11/24/1149622/data-centers-natural-gas/",
-      "title": "データセンターが自前の天然ガス発電所を建てはじめた",
-      "published_date": "2026-11-24",
-      "collected_date": "2026-11-25",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features",
-      "title": "NYT、AIメタデータを理由にPhotoshop最新版の使用を写真家に禁止",
-      "published_date": "2026-11-24",
-      "collected_date": "2026-11-25",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://towardsdatascience.com/how-to-plan-retries-for-multi-agent-workflows-before-you-write-code/",
-      "title": "マルチエージェントの再試行は、コードを書く前に設計する",
-      "published_date": "2026-11-24",
-      "collected_date": "2026-11-25",
-      "source": "Towards Data Science"
-    },
-    {
       "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
       "title": "Anthropic、AIエージェントを「誘惑」するハニーポット試験「Siren」を開発",
       "published_date": "2026-11-24",
@@ -230,11 +188,46 @@
       "published_date": "2026-12-01",
       "collected_date": "2026-12-02",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "title": "AWS、AnthropicのClaudeを初めて顧客のデータセンターで提供",
+      "published_date": "2026-12-02",
+      "collected_date": "2026-12-03",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://venturebeat.com/technology/google-unveils-gemini-4-live-and-live-translate-undercutting-elevenlabs-and-flagship-openai-voice-models-by-3x",
+      "title": "Google、音声モデル「Gemini 4 Live」を公開　他社の3分の1程度の価格に",
+      "published_date": "2026-12-02",
+      "collected_date": "2026-12-03",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "title": "Instagram、AIラベルのないリアルなAI生成コンテンツをおすすめから外す",
+      "published_date": "2026-12-02",
+      "collected_date": "2026-12-03",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "title": "AIの「自己改良」はまだ道半ば　新ベンチマークで見えた弱点",
+      "published_date": "2026-12-02",
+      "collected_date": "2026-12-03",
+      "source": "Wired (AI)"
+    },
+    {
+      "url": "https://towardsdatascience.com/a-more-accurate-ai-video-detector-missed-twice-as-many-audio-fakes/",
+      "title": "正答率の高いAI動画検出器が、音声の偽物を2倍見逃していた",
+      "published_date": "2026-12-02",
+      "collected_date": "2026-12-03",
+      "source": "Towards Data Science"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T22:02:12Z",
-    "total_articles": 33,
+    "last_updated": "2026-12-02T22:02:31Z",
+    "total_articles": 32,
     "retention_days": 7,
     "version": "1.0"
   }
