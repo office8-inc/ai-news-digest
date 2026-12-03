@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/",
-      "title": "Anthropic、AIエージェントを「誘惑」するハニーポット試験「Siren」を開発",
-      "published_date": "2026-11-24",
-      "collected_date": "2026-11-26",
-      "source": "Wired (AI)"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/11/25/1149702/ai-is-straining-americas-open-records-systems/",
-      "title": "AIが米国の情報公開制度を圧迫している",
-      "published_date": "2026-11-25",
-      "collected_date": "2026-11-26",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "title": "OpenAI、ChatGPTのChatとWorkを統合　ヘビーユーザーは上限に早く達する可能性",
-      "published_date": "2026-11-25",
-      "collected_date": "2026-11-26",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
-      "title": "FCC、SpaceXのAIデータセンター衛星を最大100万基まで承認",
-      "published_date": "2026-11-25",
-      "collected_date": "2026-11-26",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://venturebeat.com/orchestration/after-token-leaderboards-and-spending-caps-snowflake-has-a-third-idea-keep-the-cap-then-learn-from-whoever-breaks-it",
-      "title": "Snowflake、AI利用の上限は残したまま、上限を超えた社員から学ぶ",
-      "published_date": "2026-11-24",
-      "collected_date": "2026-11-26",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://towardsdatascience.com/a-second-llm-judge-hit-875-precision-but-left-21-of-33-for-humans/",
-      "title": "LLMを2台目の審査役に加えると適合率87.5%、ただし33件中21件は人間の判断に",
-      "published_date": "2026-11-25",
-      "collected_date": "2026-11-26",
-      "source": "Towards Data Science"
-    },
-    {
       "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
       "title": "Meta、英国でのエージェント「Muse」の共同テストを拒否　金融監督当局が不満",
       "published_date": "2026-11-26",
@@ -223,11 +181,46 @@
       "published_date": "2026-12-02",
       "collected_date": "2026-12-03",
       "source": "Towards Data Science"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "title": "Nvidia CEO、AIチップの中国流出を議会で認める　証言には厳しい批判",
+      "published_date": "2026-12-02",
+      "collected_date": "2026-12-04",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
+      "title": "MiniMax、新フロンティアモデル「M4」を公開　Nvidia以外のチップに最適化",
+      "published_date": "2026-12-03",
+      "collected_date": "2026-12-04",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "title": "AIショッピングエージェントはブラックフライデーで役に立ったか",
+      "published_date": "2026-12-03",
+      "collected_date": "2026-12-04",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "title": "OpenAIの温室効果ガス排出に、国連への人権申し立て",
+      "published_date": "2026-12-02",
+      "collected_date": "2026-12-04",
+      "source": "Wired (AI)"
+    },
+    {
+      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
+      "title": "AIエージェントの「記憶」をどう保つか　会話の切り捨てと要約を比べる",
+      "published_date": "2026-12-03",
+      "collected_date": "2026-12-04",
+      "source": "Towards Data Science"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T22:02:31Z",
-    "total_articles": 32,
+    "last_updated": "2026-12-03T22:02:28Z",
+    "total_articles": 31,
     "retention_days": 7,
     "version": "1.0"
   }
