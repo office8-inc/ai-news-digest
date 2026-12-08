@@ -1,48 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/",
-      "title": "AIは暗号を破るのか　週末に広がった「素因数分解」のうわさを読み解く",
-      "published_date": "2026-11-30",
-      "collected_date": "2026-12-01",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://venturebeat.com/orchestration/ai-teams-need-to-prove-their-privacy-protections-still-work-as-models-and-permissions-change",
-      "title": "モデルや権限が変わってもプライバシー保護は効いているか　「失敗の経路」から作るテスト",
-      "published_date": "2026-11-29",
-      "collected_date": "2026-12-01",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "title": "LovableやReplitに対抗したインドのバイブコーディング企業Rocketが事業終了へ",
-      "published_date": "2026-11-29",
-      "collected_date": "2026-12-01",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-      "title": "Amazon、AIエージェントと共同作業するオフィスアプリ「Quick」を発表",
-      "published_date": "2026-11-30",
-      "collected_date": "2026-12-01",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://towardsdatascience.com/gpt-62-sol-vs-gemini-4-neon-for-coding-in-codex-and-antigravity/",
-      "title": "GPT-6.2 SolとGemini 4 Neon、コーディング性能は「自社ツール上」で大差",
-      "published_date": "2026-11-30",
-      "collected_date": "2026-12-01",
-      "source": "Towards Data Science"
-    },
-    {
-      "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "title": "「売人と親友でいるようなもの」　AI依存から抜け出そうとする人たちの自助グループ",
-      "published_date": "2026-11-30",
-      "collected_date": "2026-12-01",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
       "title": "Anthropicの「暗号の大発見」、ふたを開ければ当面は心配不要",
       "published_date": "2026-12-01",
@@ -209,11 +167,46 @@
       "published_date": "2026-12-06",
       "collected_date": "2026-12-08",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "title": "ポケモンGOの開発元から生まれた企業、現実世界を写し取るAIモデル「Vega」を発表",
+      "published_date": "2026-12-08",
+      "collected_date": "2026-12-09",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
+      "title": "Google、画像生成モデル「Nano Banana 3」を公開　レイヤー分解と部分編集でデザインツールの領域へ",
+      "published_date": "2026-12-08",
+      "collected_date": "2026-12-09",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title": "Anthropic、広く使われている暗号の弱点探しにClaudeを使うことを禁止",
+      "published_date": "2026-12-08",
+      "collected_date": "2026-12-09",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+      "title": "Microsoft社長「人類はAIの制御を失った」　法的拘束力のある規制を議会に求める",
+      "published_date": "2026-12-08",
+      "collected_date": "2026-12-09",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
+      "title": "元Anthropicの研究者、AIの安全性テストは「安全劇場」だと批判し独自の監視層を開発",
+      "published_date": "2026-12-08",
+      "collected_date": "2026-12-09",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-07T22:02:18Z",
-    "total_articles": 30,
+    "last_updated": "2026-12-08T22:02:35Z",
+    "total_articles": 29,
     "retention_days": 7,
     "version": "1.0"
   }
