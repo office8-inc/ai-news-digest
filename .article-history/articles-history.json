@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "title": "Anthropicの「暗号の大発見」、ふたを開ければ当面は心配不要",
-      "published_date": "2026-12-01",
-      "collected_date": "2026-12-02",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://venturebeat.com/technology/amazon-debuts-open-weights-ai-model-ergo-running-at-up-to-2-200-tokens-per-second-on-its-trainium-chips",
-      "title": "Amazon、オープンウェイトモデル「Ergo」を公開　自社チップで毎秒2200トークン",
-      "published_date": "2026-12-01",
-      "collected_date": "2026-12-02",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "title": "Google、検索を「個人の知識エージェント」へ　社内ロードマップを報道",
-      "published_date": "2026-12-01",
-      "collected_date": "2026-12-02",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://towardsdatascience.com/enterprise-rag-advent-calendar-24-days-to-shape-a-perfect-pipeline/",
-      "title": "全24回で企業向けRAGを組み立てる連載、初回は「キーワード検索」の再評価",
-      "published_date": "2026-12-01",
-      "collected_date": "2026-12-02",
-      "source": "Towards Data Science"
-    },
-    {
-      "url": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
-      "title": "フィンチャー監督やアラニス・モリセットのAI利用に、ファンが反発",
-      "published_date": "2026-12-01",
-      "collected_date": "2026-12-02",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "title": "AWS、AnthropicのClaudeを初めて顧客のデータセンターで提供",
       "published_date": "2026-12-02",
@@ -202,10 +167,45 @@
       "published_date": "2026-12-08",
       "collected_date": "2026-12-09",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "title": "予測レポート「AI 2027」は当たっているのか　技術はほぼ予定どおり、社会への影響は外れ",
+      "published_date": "2026-12-09",
+      "collected_date": "2026-12-10",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
+      "title": "Google、Workspace向けの「Gemini agent」を本格提供　ClaudeやOpenAIのモデルも選択可能に",
+      "published_date": "2026-12-09",
+      "collected_date": "2026-12-10",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+      "title": "共和党議員として初めて、AIデータセンターの建設停止法案が提出される",
+      "published_date": "2026-12-09",
+      "collected_date": "2026-12-10",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
+      "title": "ニューヨーク州、AIで規制を見直し516件の改正案　電報での通知義務なども廃止へ",
+      "published_date": "2026-12-09",
+      "collected_date": "2026-12-10",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "title": "イランが米国の水道事業者を攻撃したマルウェア、AIで書かれた可能性が高い",
+      "published_date": "2026-12-09",
+      "collected_date": "2026-12-10",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-08T22:02:35Z",
+    "last_updated": "2026-12-09T22:02:24Z",
     "total_articles": 29,
     "retention_days": 7,
     "version": "1.0"
