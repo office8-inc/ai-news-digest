@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-      "title": "Nvidia CEO、AIチップの中国流出を議会で認める　証言には厳しい批判",
-      "published_date": "2026-12-02",
-      "collected_date": "2026-12-04",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://venturebeat.com/technology/minimax-m4-is-here-a-new-frontier-model-optimized-for-non-nvidia-chips-with-open-weights-to-come",
-      "title": "MiniMax、新フロンティアモデル「M4」を公開　Nvidia以外のチップに最適化",
-      "published_date": "2026-12-03",
-      "collected_date": "2026-12-04",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-      "title": "AIショッピングエージェントはブラックフライデーで役に立ったか",
-      "published_date": "2026-12-03",
-      "collected_date": "2026-12-04",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "title": "OpenAIの温室効果ガス排出に、国連への人権申し立て",
-      "published_date": "2026-12-02",
-      "collected_date": "2026-12-04",
-      "source": "Wired (AI)"
-    },
-    {
-      "url": "https://towardsdatascience.com/ai-agent-memory-explained-trimming-vs-summarization-with-the-openai-api/",
-      "title": "AIエージェントの「記憶」をどう保つか　会話の切り捨てと要約を比べる",
-      "published_date": "2026-12-03",
-      "collected_date": "2026-12-04",
-      "source": "Towards Data Science"
-    },
-    {
       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
       "title": "OpenAIとAnthropic、新たに見つかった暗号の弱点は「差し迫った脅威ではない」と表明",
       "published_date": "2026-12-05",
@@ -195,10 +160,45 @@
       "published_date": "2026-12-10",
       "collected_date": "2026-12-11",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "title": "AnthropicとOpenAIの元安全性担当者、古巣を規制するため議員への働きかけを始める",
+      "published_date": "2026-12-12",
+      "collected_date": "2026-12-14",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
+      "title": "専門家はAIに86%の割合で同意した　AIの意見がランダムに割り振られていても",
+      "published_date": "2026-12-13",
+      "collected_date": "2026-12-14",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "title": "OpenAIが公表したChatGPTの電力・水使用量　「1回あたり」の数字では見えないもの",
+      "published_date": "2026-12-12",
+      "collected_date": "2026-12-14",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "title": "元CISA長官「AIがもたらすセキュリティ上の危機は、残された時間が少ない」",
+      "published_date": "2026-12-12",
+      "collected_date": "2026-12-14",
+      "source": "Wired (AI)"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "title": "体外受精（IVF）に広がるAI　本当に役立っているのかはまだわからない",
+      "published_date": "2026-12-11",
+      "collected_date": "2026-12-14",
+      "source": "MIT Technology Review"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-10T22:02:50Z",
+    "last_updated": "2026-12-13T22:02:18Z",
     "total_articles": 28,
     "retention_days": 7,
     "version": "1.0"
