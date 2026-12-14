@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "title": "OpenAIとAnthropic、新たに見つかった暗号の弱点は「差し迫った脅威ではない」と表明",
-      "published_date": "2026-12-05",
-      "collected_date": "2026-12-07",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://venturebeat.com/orchestration/when-ai-agents-rewrite-their-own-workflows-a-one-time-safety-review-is-no-longer-enough",
-      "title": "自分のワークフローを書き換えるAIエージェントには、一度きりの安全審査では足りない",
-      "published_date": "2026-12-06",
-      "collected_date": "2026-12-07",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
-      "title": "AIは製薬業界を内側から変えつつある　ただし変化は少しずつ",
-      "published_date": "2026-12-04",
-      "collected_date": "2026-12-07",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://towardsdatascience.com/co-locate-llm-inference-and-training-on-shared-gpus-with-nvidia-mps/",
-      "title": "推論と学習でGPUを共有すると何が起きるか　NVIDIA MPSで試す",
-      "published_date": "2026-12-06",
-      "collected_date": "2026-12-07",
-      "source": "Towards Data Science"
-    },
-    {
       "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
       "title": "OpenAI主任科学者「AI開発に止まる地点を決めるべきだ」",
       "published_date": "2026-12-07",
@@ -195,11 +167,46 @@
       "published_date": "2026-12-11",
       "collected_date": "2026-12-14",
       "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
+      "title": "OpenAI、声だけでPC全体をほぼリアルタイムに操作するエージェント「Skydive」を発表",
+      "published_date": "2026-12-14",
+      "collected_date": "2026-12-15",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "title": "Google、先回りして声をかける「Gemini Agent」を公開　Metaの「Muse」に対抗",
+      "published_date": "2026-12-14",
+      "collected_date": "2026-12-15",
+      "source": "Wired (AI)"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "title": "医師が自分の「AIクローン」を作り報酬を得る　製薬会社の市場調査を置き換える新ビジネス",
+      "published_date": "2026-12-14",
+      "collected_date": "2026-12-15",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "title": "Meta、AI学習のため最大2,000万冊の書籍をスキャンする「Project Vellum」を計画",
+      "published_date": "2026-12-14",
+      "collected_date": "2026-12-15",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "title": "Perplexity、評価額350億ドルで資金調達　Nvidiaも参加",
+      "published_date": "2026-12-14",
+      "collected_date": "2026-12-15",
+      "source": "TechCrunch AI"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-13T22:02:18Z",
-    "total_articles": 28,
+    "last_updated": "2026-12-14T22:02:07Z",
+    "total_articles": 29,
     "retention_days": 7,
     "version": "1.0"
   }
