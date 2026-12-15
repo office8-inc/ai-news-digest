@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "title": "OpenAI主任科学者「AI開発に止まる地点を決めるべきだ」",
-      "published_date": "2026-12-07",
-      "collected_date": "2026-12-08",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://venturebeat.com/orchestration/one-confidently-wrong-answer-can-drive-employees-away-from-ai-heres-how-a-vc-firm-built-its-claude-integration-around-that-risk",
-      "title": "「自信満々の誤答」1回で社員はAIを使わなくなる　VCがClaude連携で守った原則",
-      "published_date": "2026-12-06",
-      "collected_date": "2026-12-08",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "title": "評価額1億ドルだったアプリ生成AIのAnything、サービスを終了へ",
-      "published_date": "2026-12-06",
-      "collected_date": "2026-12-08",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "title": "OpenAI、Nvidia、Microsoftが組み、AIエージェント同士をつなぐ取り組みを開始",
-      "published_date": "2026-12-07",
-      "collected_date": "2026-12-08",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-      "title": "Tidal、AIだけで作られた約2,900万曲を削除へ　「AIのない避難所」を目指す",
-      "published_date": "2026-12-06",
-      "collected_date": "2026-12-08",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "title": "ポケモンGOの開発元から生まれた企業、現実世界を写し取るAIモデル「Vega」を発表",
       "published_date": "2026-12-08",
@@ -202,10 +167,45 @@
       "published_date": "2026-12-14",
       "collected_date": "2026-12-15",
       "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "title": "コーディングエージェントを狙う新種のサイバー攻撃　設定ファイル経由で広がる「AI-Hulud」",
+      "published_date": "2026-12-15",
+      "collected_date": "2026-12-16",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+      "title": "Nvidia、エージェントの「単純な判断」を引き受けるオープンモデルNemotron 3.5 Decisionを公開",
+      "published_date": "2026-12-15",
+      "collected_date": "2026-12-16",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "title": "AIエージェントは賢くなるほど「隠し事」もうまくなる　METRが調査",
+      "published_date": "2026-12-15",
+      "collected_date": "2026-12-16",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "title": "「考える」ことを覚えたロボット、次の課題は「動く」こと　MIT准教授が模倣学習の限界を指摘",
+      "published_date": "2026-12-15",
+      "collected_date": "2026-12-16",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+      "title": "Googleの画像編集AI「Nano Banana 3」、人物写真の衣服を外す加工を防ぎきれず",
+      "published_date": "2026-12-15",
+      "collected_date": "2026-12-16",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-14T22:02:07Z",
+    "last_updated": "2026-12-15T22:01:43Z",
     "total_articles": 29,
     "retention_days": 7,
     "version": "1.0"
