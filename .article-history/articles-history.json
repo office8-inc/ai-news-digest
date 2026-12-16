@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "title": "ポケモンGOの開発元から生まれた企業、現実世界を写し取るAIモデル「Vega」を発表",
-      "published_date": "2026-12-08",
-      "collected_date": "2026-12-09",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://venturebeat.com/technology/googles-nano-banana-3-is-here-and-now-lets-you-spot-edit-ai-images-upscale-to-8k-and-export-svgs-via-api",
-      "title": "Google、画像生成モデル「Nano Banana 3」を公開　レイヤー分解と部分編集でデザインツールの領域へ",
-      "published_date": "2026-12-08",
-      "collected_date": "2026-12-09",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "title": "Anthropic、広く使われている暗号の弱点探しにClaudeを使うことを禁止",
-      "published_date": "2026-12-08",
-      "collected_date": "2026-12-09",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "title": "Microsoft社長「人類はAIの制御を失った」　法的拘束力のある規制を議会に求める",
-      "published_date": "2026-12-08",
-      "collected_date": "2026-12-09",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "title": "元Anthropicの研究者、AIの安全性テストは「安全劇場」だと批判し独自の監視層を開発",
-      "published_date": "2026-12-08",
-      "collected_date": "2026-12-09",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "title": "予測レポート「AI 2027」は当たっているのか　技術はほぼ予定どおり、社会への影響は外れ",
       "published_date": "2026-12-09",
@@ -202,10 +167,45 @@
       "published_date": "2026-12-15",
       "collected_date": "2026-12-16",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "title": "米4州がAI大手を提訴　「超危険な活動」だとして最先端モデルの開発停止を請求",
+      "published_date": "2026-12-16",
+      "collected_date": "2026-12-17",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
+      "title": "Google、サイバーセキュリティ特化AI「Gemini Titanium」を発表　48時間で重大な脆弱性100件超を発見",
+      "published_date": "2026-12-16",
+      "collected_date": "2026-12-17",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
+      "title": "ボットが初めて人間を上回る　Cloudflareの年次報告が示すウェブの変化",
+      "published_date": "2026-12-16",
+      "collected_date": "2026-12-17",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "title": "Google、学校が検索のAI機能をオフにできるように　FTCと10億ドルで和解",
+      "published_date": "2026-12-16",
+      "collected_date": "2026-12-17",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "title": "Metaのデータセンター増強に遅れ　年内目標に約300メガワット届かない見通し",
+      "published_date": "2026-12-16",
+      "collected_date": "2026-12-17",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-15T22:01:43Z",
+    "last_updated": "2026-12-16T22:01:53Z",
     "total_articles": 29,
     "retention_days": 7,
     "version": "1.0"
