@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "title": "予測レポート「AI 2027」は当たっているのか　技術はほぼ予定どおり、社会への影響は外れ",
-      "published_date": "2026-12-09",
-      "collected_date": "2026-12-10",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
-      "title": "Google、Workspace向けの「Gemini agent」を本格提供　ClaudeやOpenAIのモデルも選択可能に",
-      "published_date": "2026-12-09",
-      "collected_date": "2026-12-10",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "title": "共和党議員として初めて、AIデータセンターの建設停止法案が提出される",
-      "published_date": "2026-12-09",
-      "collected_date": "2026-12-10",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "title": "ニューヨーク州、AIで規制を見直し516件の改正案　電報での通知義務なども廃止へ",
-      "published_date": "2026-12-09",
-      "collected_date": "2026-12-10",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
-      "title": "イランが米国の水道事業者を攻撃したマルウェア、AIで書かれた可能性が高い",
-      "published_date": "2026-12-09",
-      "collected_date": "2026-12-10",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
       "title": "Claudeはコーディングで58%、Geminiは5%　それでも「Gemini 4 Neon」が開発者の間で伸びている",
       "published_date": "2026-12-09",
@@ -202,10 +167,45 @@
       "published_date": "2026-12-16",
       "collected_date": "2026-12-17",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "title": "元AI研究者らが宣誓供述　OpenAIとAnthropicは競争のために安全基準を曲げたと主張",
+      "published_date": "2026-12-16",
+      "collected_date": "2026-12-18",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "title": "Mistral、新オープンウェイトモデルを公開　中国勢より安く動かせると主張",
+      "published_date": "2026-12-17",
+      "collected_date": "2026-12-18",
+      "source": "Wired (AI)"
+    },
+    {
+      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
+      "title": "Metaの動画生成AI「Muse Video 2」がGoogleを抜いて首位に　30秒の動画が2.40ドル",
+      "published_date": "2026-12-16",
+      "collected_date": "2026-12-18",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "title": "AIエージェントがお金で失敗したら誰の責任か　銀行は「利用者の責任」と規約に明記",
+      "published_date": "2026-12-17",
+      "collected_date": "2026-12-18",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "title": "10のグラフで振り返る2026年のAI",
+      "published_date": "2026-12-17",
+      "collected_date": "2026-12-18",
+      "source": "MIT Technology Review"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-16T22:01:53Z",
+    "last_updated": "2026-12-17T22:02:04Z",
     "total_articles": 29,
     "retention_days": 7,
     "version": "1.0"
