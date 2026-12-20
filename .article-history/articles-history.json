@@ -1,34 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://venturebeat.com/orchestration/gemini-4-neon-is-gaining-ground-with-developers-but-claude-led-gemini-58-to-5-for-coding-in-vbs-november-surveys",
-      "title": "Claudeはコーディングで58%、Geminiは5%　それでも「Gemini 4 Neon」が開発者の間で伸びている",
-      "published_date": "2026-12-09",
-      "collected_date": "2026-12-11",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "title": "Googleの勤続14年のエンジニアが辞職　「AI開発のペースは無謀だ」",
-      "published_date": "2026-12-10",
-      "collected_date": "2026-12-11",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "title": "Nvidia、AIシステムを「売らずに所有し続ける」方式へ　中国へのチップ横流し対策",
-      "published_date": "2026-12-10",
-      "collected_date": "2026-12-11",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
-      "title": "AIだけが理解できる言語「ニューラリーズ」　人間にとっての問題とは",
-      "published_date": "2026-12-10",
-      "collected_date": "2026-12-11",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
       "title": "AnthropicとOpenAIの元安全性担当者、古巣を規制するため議員への働きかけを始める",
       "published_date": "2026-12-12",
@@ -202,11 +174,46 @@
       "published_date": "2026-12-17",
       "collected_date": "2026-12-18",
       "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "title": "OpenAI、ミレニアム懸賞問題をまた1つ解いたと主張",
+      "published_date": "2026-12-20",
+      "collected_date": "2026-12-21",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "title": "米上院、先端AIチップの輸出規制法案を全会一致で可決",
+      "published_date": "2026-12-20",
+      "collected_date": "2026-12-21",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second",
+      "title": "Google、軽量AIモデル「Gemini Helium」を公開",
+      "published_date": "2026-12-18",
+      "collected_date": "2026-12-21",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/",
+      "title": "データセンター建設ラッシュが生む「メタン問題」",
+      "published_date": "2026-12-18",
+      "collected_date": "2026-12-21",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "title": "「AIファースト」を掲げたDuolingoに熱心なユーザーが反発",
+      "published_date": "2026-12-18",
+      "collected_date": "2026-12-21",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-17T22:02:04Z",
-    "total_articles": 29,
+    "last_updated": "2026-12-20T22:02:32Z",
+    "total_articles": 30,
     "retention_days": 7,
     "version": "1.0"
   }
