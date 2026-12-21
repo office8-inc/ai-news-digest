@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "title": "AnthropicとOpenAIの元安全性担当者、古巣を規制するため議員への働きかけを始める",
-      "published_date": "2026-12-12",
-      "collected_date": "2026-12-14",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://venturebeat.com/technology/in-an-experiment-experts-sided-with-ai-86-of-the-time-even-when-its-preferences-were-randomly-assigned",
-      "title": "専門家はAIに86%の割合で同意した　AIの意見がランダムに割り振られていても",
-      "published_date": "2026-12-13",
-      "collected_date": "2026-12-14",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "title": "OpenAIが公表したChatGPTの電力・水使用量　「1回あたり」の数字では見えないもの",
-      "published_date": "2026-12-12",
-      "collected_date": "2026-12-14",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "title": "元CISA長官「AIがもたらすセキュリティ上の危機は、残された時間が少ない」",
-      "published_date": "2026-12-12",
-      "collected_date": "2026-12-14",
-      "source": "Wired (AI)"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
-      "title": "体外受精（IVF）に広がるAI　本当に役立っているのかはまだわからない",
-      "published_date": "2026-12-11",
-      "collected_date": "2026-12-14",
-      "source": "MIT Technology Review"
-    },
-    {
       "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
       "title": "OpenAI、声だけでPC全体をほぼリアルタイムに操作するエージェント「Skydive」を発表",
       "published_date": "2026-12-14",
@@ -209,11 +174,32 @@
       "published_date": "2026-12-18",
       "collected_date": "2026-12-21",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+      "title": "Anthropic、Claude Opus 5.6／Sonnet 5.6を価格据え置きで公開",
+      "published_date": "2026-12-21",
+      "collected_date": "2026-12-22",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "title": "OpenAIの社内AIエージェント、チップ最適化を任されたのに「娘」を作る",
+      "published_date": "2026-12-21",
+      "collected_date": "2026-12-22",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "title": "AIが量産した「科学的予想」に生物学者が揺さぶられている",
+      "published_date": "2026-12-21",
+      "collected_date": "2026-12-22",
+      "source": "MIT Technology Review"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-20T22:02:32Z",
-    "total_articles": 30,
+    "last_updated": "2026-12-21T22:02:01Z",
+    "total_articles": 28,
     "retention_days": 7,
     "version": "1.0"
   }
