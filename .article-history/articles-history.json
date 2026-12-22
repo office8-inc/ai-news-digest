@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://venturebeat.com/orchestration/openai-unveils-skydive-a-persistent-audio-visual-agent-that-controls-your-entire-computer-by-voice-in-near-realtime",
-      "title": "OpenAI、声だけでPC全体をほぼリアルタイムに操作するエージェント「Skydive」を発表",
-      "published_date": "2026-12-14",
-      "collected_date": "2026-12-15",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
-      "title": "Google、先回りして声をかける「Gemini Agent」を公開　Metaの「Muse」に対抗",
-      "published_date": "2026-12-14",
-      "collected_date": "2026-12-15",
-      "source": "Wired (AI)"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "title": "医師が自分の「AIクローン」を作り報酬を得る　製薬会社の市場調査を置き換える新ビジネス",
-      "published_date": "2026-12-14",
-      "collected_date": "2026-12-15",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "title": "Meta、AI学習のため最大2,000万冊の書籍をスキャンする「Project Vellum」を計画",
-      "published_date": "2026-12-14",
-      "collected_date": "2026-12-15",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "title": "Perplexity、評価額350億ドルで資金調達　Nvidiaも参加",
-      "published_date": "2026-12-14",
-      "collected_date": "2026-12-15",
-      "source": "TechCrunch AI"
-    },
-    {
       "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "title": "コーディングエージェントを狙う新種のサイバー攻撃　設定ファイル経由で広がる「AI-Hulud」",
       "published_date": "2026-12-15",
@@ -195,10 +160,45 @@
       "published_date": "2026-12-21",
       "collected_date": "2026-12-22",
       "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
+      "title": "OpenAI、数学やチップ設計に強い「GPT-Ada」を発表",
+      "published_date": "2026-12-21",
+      "collected_date": "2026-12-23",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "title": "Google、「AI検索でサイトを訪れる人は大きく減る」と認めたブログ記事を削除",
+      "published_date": "2026-12-22",
+      "collected_date": "2026-12-23",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "title": "Anthropicの脆弱性スキャナー、修正案付きの報告は直りやすいが修正は25%どまり",
+      "published_date": "2026-12-22",
+      "collected_date": "2026-12-23",
+      "source": "Wired (AI)"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "title": "AIコーディングエージェント「Devin」がiPhoneとiPadに対応",
+      "published_date": "2026-12-22",
+      "collected_date": "2026-12-23",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "title": "AIが発見を重ねる時代に、科学者の役割はどうなるのか",
+      "published_date": "2026-12-22",
+      "collected_date": "2026-12-23",
+      "source": "MIT Technology Review"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-21T22:02:01Z",
+    "last_updated": "2026-12-22T22:02:08Z",
     "total_articles": 28,
     "retention_days": 7,
     "version": "1.0"
