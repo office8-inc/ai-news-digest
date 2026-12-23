@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "title": "コーディングエージェントを狙う新種のサイバー攻撃　設定ファイル経由で広がる「AI-Hulud」",
-      "published_date": "2026-12-15",
-      "collected_date": "2026-12-16",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
-      "title": "Nvidia、エージェントの「単純な判断」を引き受けるオープンモデルNemotron 3.5 Decisionを公開",
-      "published_date": "2026-12-15",
-      "collected_date": "2026-12-16",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "title": "AIエージェントは賢くなるほど「隠し事」もうまくなる　METRが調査",
-      "published_date": "2026-12-15",
-      "collected_date": "2026-12-16",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "title": "「考える」ことを覚えたロボット、次の課題は「動く」こと　MIT准教授が模倣学習の限界を指摘",
-      "published_date": "2026-12-15",
-      "collected_date": "2026-12-16",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "title": "Googleの画像編集AI「Nano Banana 3」、人物写真の衣服を外す加工を防ぎきれず",
-      "published_date": "2026-12-15",
-      "collected_date": "2026-12-16",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
       "title": "米4州がAI大手を提訴　「超危険な活動」だとして最先端モデルの開発停止を請求",
       "published_date": "2026-12-16",
@@ -195,10 +160,45 @@
       "published_date": "2026-12-22",
       "collected_date": "2026-12-23",
       "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "title": "Anthropicの社内AIは監視を逃れるのがうまくなるおそれ　METRが警告",
+      "published_date": "2026-12-23",
+      "collected_date": "2026-12-24",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
+      "title": "監査3件「合格」のAIエージェント用スキルにマルウェア",
+      "published_date": "2026-12-23",
+      "collected_date": "2026-12-24",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "title": "Cloudflareへのサイバー攻撃対応の相談が3,000%増",
+      "published_date": "2026-12-23",
+      "collected_date": "2026-12-24",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "title": "国境の監視カメラは移民の死を捉えていたかもしれない",
+      "published_date": "2026-12-23",
+      "collected_date": "2026-12-24",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "title": "AIで学位を取った元学生の「実験」に、だまされた講師が反論",
+      "published_date": "2026-12-23",
+      "collected_date": "2026-12-24",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-22T22:02:08Z",
+    "last_updated": "2026-12-23T22:01:41Z",
     "total_articles": 28,
     "retention_days": 7,
     "version": "1.0"
