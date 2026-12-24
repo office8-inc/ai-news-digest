@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "title": "米4州がAI大手を提訴　「超危険な活動」だとして最先端モデルの開発停止を請求",
-      "published_date": "2026-12-16",
-      "collected_date": "2026-12-17",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://venturebeat.com/security/google-unveils-gemini-titanium-a-cybersecurity-ai-model-that-found-more-than-100-critical-vulnerabilities-in-48-hours",
-      "title": "Google、サイバーセキュリティ特化AI「Gemini Titanium」を発表　48時間で重大な脆弱性100件超を発見",
-      "published_date": "2026-12-16",
-      "collected_date": "2026-12-17",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "title": "ボットが初めて人間を上回る　Cloudflareの年次報告が示すウェブの変化",
-      "published_date": "2026-12-16",
-      "collected_date": "2026-12-17",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "title": "Google、学校が検索のAI機能をオフにできるように　FTCと10億ドルで和解",
-      "published_date": "2026-12-16",
-      "collected_date": "2026-12-17",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "title": "Metaのデータセンター増強に遅れ　年内目標に約300メガワット届かない見通し",
-      "published_date": "2026-12-16",
-      "collected_date": "2026-12-17",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
       "title": "元AI研究者らが宣誓供述　OpenAIとAnthropicは競争のために安全基準を曲げたと主張",
       "published_date": "2026-12-16",
@@ -195,11 +160,39 @@
       "published_date": "2026-12-23",
       "collected_date": "2026-12-24",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "title": "OpenAI、詩を書き「結婚式」を開いた実験モデルの試験を再開",
+      "published_date": "2026-12-24",
+      "collected_date": "2026-12-25",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "title": "Sam Altman氏、AIの安全を担う連邦機関の新設を提案",
+      "published_date": "2026-12-23",
+      "collected_date": "2026-12-25",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "title": "AIがもたらす「未来の衝撃」を技術史から読み解く",
+      "published_date": "2026-12-24",
+      "collected_date": "2026-12-25",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "title": "AI製とばれても人気は落ちない　偽コンテンツへの抵抗感が薄れた2026年",
+      "published_date": "2026-12-24",
+      "collected_date": "2026-12-25",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-23T22:01:41Z",
-    "total_articles": 28,
+    "last_updated": "2026-12-24T22:01:37Z",
+    "total_articles": 27,
     "retention_days": 7,
     "version": "1.0"
   }
