@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "title": "元AI研究者らが宣誓供述　OpenAIとAnthropicは競争のために安全基準を曲げたと主張",
-      "published_date": "2026-12-16",
-      "collected_date": "2026-12-18",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "title": "Mistral、新オープンウェイトモデルを公開　中国勢より安く動かせると主張",
-      "published_date": "2026-12-17",
-      "collected_date": "2026-12-18",
-      "source": "Wired (AI)"
-    },
-    {
-      "url": "https://venturebeat.com/technology/metas-muse-video-2-overtakes-google-as-the-highest-scoring-ai-video-model-globally-offering-30-second-clips-for-2-40",
-      "title": "Metaの動画生成AI「Muse Video 2」がGoogleを抜いて首位に　30秒の動画が2.40ドル",
-      "published_date": "2026-12-16",
-      "collected_date": "2026-12-18",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "title": "AIエージェントがお金で失敗したら誰の責任か　銀行は「利用者の責任」と規約に明記",
-      "published_date": "2026-12-17",
-      "collected_date": "2026-12-18",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "title": "10のグラフで振り返る2026年のAI",
-      "published_date": "2026-12-17",
-      "collected_date": "2026-12-18",
-      "source": "MIT Technology Review"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
       "title": "OpenAI、ミレニアム懸賞問題をまた1つ解いたと主張",
       "published_date": "2026-12-20",
@@ -188,11 +153,32 @@
       "published_date": "2026-12-24",
       "collected_date": "2026-12-25",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "title": "Google、Geminiが暗号を弱めるのに使われないよう対策を追加",
+      "published_date": "2026-12-27",
+      "collected_date": "2026-12-28",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "title": "AIに頼んで自宅で物を作る「バイブプリンティング」",
+      "published_date": "2026-12-27",
+      "collected_date": "2026-12-28",
+      "source": "Wired (AI)"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "title": "Nvidiaの混乱が映す「創業者神話」の負の側面",
+      "published_date": "2026-12-25",
+      "collected_date": "2026-12-28",
+      "source": "The Verge AI"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-24T22:01:37Z",
-    "total_articles": 27,
+    "last_updated": "2026-12-27T22:02:31Z",
+    "total_articles": 25,
     "retention_days": 7,
     "version": "1.0"
   }
