@@ -1,27 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
-      "title": "Anthropic、Claude Opus 5.6／Sonnet 5.6を価格据え置きで公開",
-      "published_date": "2026-12-21",
-      "collected_date": "2026-12-22",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "title": "OpenAIの社内AIエージェント、チップ最適化を任されたのに「娘」を作る",
-      "published_date": "2026-12-21",
-      "collected_date": "2026-12-22",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "title": "AIが量産した「科学的予想」に生物学者が揺さぶられている",
-      "published_date": "2026-12-21",
-      "collected_date": "2026-12-22",
-      "source": "MIT Technology Review"
-    },
-    {
       "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
       "title": "OpenAI、数学やチップ設計に強い「GPT-Ada」を発表",
       "published_date": "2026-12-21",
@@ -160,11 +139,46 @@
       "published_date": "2026-12-28",
       "collected_date": "2026-12-29",
       "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "title": "2027年のサイバーセキュリティ、4つの予測",
+      "published_date": "2026-12-29",
+      "collected_date": "2026-12-30",
+      "source": "MIT Technology Review"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "title": "AIは「使う側には安く、作る側には高く」なる",
+      "published_date": "2026-12-29",
+      "collected_date": "2026-12-30",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title": "Anthropic、Claude Desktopから端末情報を集める機能を削除",
+      "published_date": "2026-12-29",
+      "collected_date": "2026-12-30",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://towardsdatascience.com/estimating-the-true-quality-of-your-ai-application-with-an-imperfect-llm-judge/",
+      "title": "LLMの採点ミスを補正して、AIアプリの本当の品質を見積もる",
+      "published_date": "2026-12-29",
+      "collected_date": "2026-12-30",
+      "source": "Towards Data Science"
+    },
+    {
+      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+      "title": "「脳にAIをつなぐ」構想が現実味",
+      "published_date": "2026-12-29",
+      "collected_date": "2026-12-30",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-28T22:01:46Z",
-    "total_articles": 23,
+    "last_updated": "2026-12-29T22:02:13Z",
+    "total_articles": 25,
     "retention_days": 7,
     "version": "1.0"
   }
