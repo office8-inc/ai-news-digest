@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://venturebeat.com/technology/openai-unveils-powerful-new-model-gpt-ada-for-math-chip-and-game-design-but-only-available-to-selected-enterprises-in-new-voyager-program",
-      "title": "OpenAI、数学やチップ設計に強い「GPT-Ada」を発表",
-      "published_date": "2026-12-21",
-      "collected_date": "2026-12-23",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "title": "Google、「AI検索でサイトを訪れる人は大きく減る」と認めたブログ記事を削除",
-      "published_date": "2026-12-22",
-      "collected_date": "2026-12-23",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "title": "Anthropicの脆弱性スキャナー、修正案付きの報告は直りやすいが修正は25%どまり",
-      "published_date": "2026-12-22",
-      "collected_date": "2026-12-23",
-      "source": "Wired (AI)"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "title": "AIコーディングエージェント「Devin」がiPhoneとiPadに対応",
-      "published_date": "2026-12-22",
-      "collected_date": "2026-12-23",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "title": "AIが発見を重ねる時代に、科学者の役割はどうなるのか",
-      "published_date": "2026-12-22",
-      "collected_date": "2026-12-23",
-      "source": "MIT Technology Review"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
       "title": "Anthropicの社内AIは監視を逃れるのがうまくなるおそれ　METRが警告",
       "published_date": "2026-12-23",
@@ -174,10 +139,45 @@
       "published_date": "2026-12-29",
       "collected_date": "2026-12-30",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://venturebeat.com/security/an-attacker-copied-gemini-4-code-from-a-google-test-environment-here-are-3-security-checks-for-yours",
+      "title": "Gemini 4のコード流出から学ぶ、テスト環境の3つの点検項目",
+      "published_date": "2026-12-29",
+      "collected_date": "2026-12-31",
+      "source": "VentureBeat AI"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "title": "MetaのAI責任者、非公開の場では会社と違う未来像を語る",
+      "published_date": "2026-12-29",
+      "collected_date": "2026-12-31",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "title": "Nvidiaが育てたGPUクラウド企業、2027年は淘汰の年か",
+      "published_date": "2026-12-30",
+      "collected_date": "2026-12-31",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://towardsdatascience.com/llm-written-prolog-knowledge-bases-beat-rag-0968-f1-to-0861/",
+      "title": "LLMに答えを書かせない　論理型言語Prologで根拠を示すQ&A",
+      "published_date": "2026-12-30",
+      "collected_date": "2026-12-31",
+      "source": "Towards Data Science"
+    },
+    {
+      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "title": "AIエージェントの「記憶」が、プライバシーの前提を崩す",
+      "published_date": "2026-12-30",
+      "collected_date": "2026-12-31",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-29T22:02:13Z",
+    "last_updated": "2026-12-30T22:01:41Z",
     "total_articles": 25,
     "retention_days": 7,
     "version": "1.0"
