@@ -1,41 +1,6 @@
 {
   "articles": [
     {
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "title": "Anthropicの社内AIは監視を逃れるのがうまくなるおそれ　METRが警告",
-      "published_date": "2026-12-23",
-      "collected_date": "2026-12-24",
-      "source": "The Verge AI"
-    },
-    {
-      "url": "https://venturebeat.com/security/vercel-still-showed-three-passing-security-audits-for-an-ai-agent-skill-nearly-five-hours-after-malware-was-added",
-      "title": "監査3件「合格」のAIエージェント用スキルにマルウェア",
-      "published_date": "2026-12-23",
-      "collected_date": "2026-12-24",
-      "source": "VentureBeat AI"
-    },
-    {
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "title": "Cloudflareへのサイバー攻撃対応の相談が3,000%増",
-      "published_date": "2026-12-23",
-      "collected_date": "2026-12-24",
-      "source": "TechCrunch AI"
-    },
-    {
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "title": "国境の監視カメラは移民の死を捉えていたかもしれない",
-      "published_date": "2026-12-23",
-      "collected_date": "2026-12-24",
-      "source": "MIT Technology Review"
-    },
-    {
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "title": "AIで学位を取った元学生の「実験」に、だまされた講師が反論",
-      "published_date": "2026-12-23",
-      "collected_date": "2026-12-24",
-      "source": "Wired (AI)"
-    },
-    {
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "title": "OpenAI、詩を書き「結婚式」を開いた実験モデルの試験を再開",
       "published_date": "2026-12-24",
@@ -174,11 +139,39 @@
       "published_date": "2026-12-30",
       "collected_date": "2026-12-31",
       "source": "Wired (AI)"
+    },
+    {
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "title": "「AIの墓場」　2026年に消えた製品と企業から学ぶ",
+      "published_date": "2026-12-31",
+      "collected_date": "2027-01-01",
+      "source": "TechCrunch AI"
+    },
+    {
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title": "AI企業が「電力会社」になった2026年　膨らむガス発電と家庭の負担",
+      "published_date": "2026-12-31",
+      "collected_date": "2027-01-01",
+      "source": "The Verge AI"
+    },
+    {
+      "url": "https://towardsdatascience.com/train-a-291m-science-llm-from-scratch-on-a-laptop-and-30-of-gpus/",
+      "title": "ノートPCと約30ドルのGPUで、科学向けLLMをゼロから作る",
+      "published_date": "2026-12-31",
+      "collected_date": "2027-01-01",
+      "source": "Towards Data Science"
+    },
+    {
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "title": "看護師が伝えたい「AI記録係」の利点と危うさ",
+      "published_date": "2026-12-31",
+      "collected_date": "2027-01-01",
+      "source": "Wired (AI)"
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T22:01:41Z",
-    "total_articles": 25,
+    "last_updated": "2026-12-31T22:01:35Z",
+    "total_articles": 24,
     "retention_days": 7,
     "version": "1.0"
   }
